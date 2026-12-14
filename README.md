@@ -332,6 +332,7 @@ Xem thêm hướng dẫn đóng góp tại [CONTRIBUTING.md](CONTRIBUTING.md)
 
 | 👨‍🏫 Vai Trò | 📧 Thông Tin |
 | ----------- | ------------ |
+| **Giảng Viên Hướng Dẫn** | **Ts. Nguyễn Quốc Long**<br>Email: quoclongdng@gmail.com |
 | **Giảng Viên Hướng Dẫn** | **Th.S Trần Kim Sanh**<br>Email: trankimsanh@dtu.edu.vn |
 
 ### 📞 Liên hệ Team DTU-DZ2
