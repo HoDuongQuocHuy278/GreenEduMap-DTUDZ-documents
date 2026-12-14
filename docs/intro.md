@@ -98,7 +98,7 @@ Dự án hướng tới xây dựng hệ sinh thái đô thị xanh thông minh,
 Dự án này được phân phối dưới [GNU General Public License v3.0](../LICENSE). Xem file `LICENSE` để biết thêm chi tiết.
 
 ## 👨‍🏫 Giảng viên hướng dẫn
-
+- **Ts. Nguyễn Quốc Long**: quoclongdng@gmail.com
 - **Th.S Trần Kim Sanh**: trankimsanh@dtu.edu.vn
 
 ## 📞 Liên hệ Team DTU-DZ2

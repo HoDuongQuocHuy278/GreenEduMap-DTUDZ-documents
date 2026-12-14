@@ -80,6 +80,7 @@ Xem chi tiết tại [OpenData Service](Services/OpenDataService/Readme.md).
 
 | Role | Name | Email |
 | --------- | ------------------------ | --------------------------------------------------------------------- |
+| Advisor | **Ts. Nguyễn Quốc Long** | [quoclongdng@gmail.com](mailto:quoclongdng@gmail.com) |
 | Advisor | **Th.S Trần Kim Sanh** | [trankimsanh@dtu.edu.vn](mailto:trankimsanh@dtu.edu.vn) |
 | Leader / Developer | **Trần Xuân Trường** | [xuantruong081205@gmail.com](mailto:xuantruong081205@gmail.com) |
 | Developer | **Hồ Dương Quốc Huy** | [huyho2782005@gmail.com](mailto:huyho2782005@gmail.com) |
