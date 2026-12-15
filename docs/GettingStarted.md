@@ -1,6 +1,8 @@
 # 📝 Tổng quan về GreenEduMap
 
-![Banner](../static/img/banner_greenedu.png)
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+<img alt="Banner" src={useBaseUrl("/img/banner_greenedu.png")} />
 
 ## 🎯 Mục tiêu dự án
 

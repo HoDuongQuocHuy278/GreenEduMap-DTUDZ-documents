@@ -14,7 +14,7 @@
 
 </div>
 
-![Banner](assets/images/banner_greenedu.png)
+![Banner](static/img/banner_greenedu.png)
 
 > _"Xanh hơn mỗi ngày – Dữ liệu vì cộng đồng xanh 🌍"_
 
@@ -33,7 +33,7 @@ Dự án tập trung hình thành một nền tảng toàn diện kết hợp AI
 
 ## 👥 Dự án này dành cho ai?
 
-![Banner](assets/images/doi_tuong_chinh.jpg)
+![Banner](static/img/doi_tuong_chinh.jpg)
 
 1. **Người dân & Sinh viên** → xem chất lượng sống, nhận cảnh báo ô nhiễm, nắng nóng, mưa ngập theo khu vực/tuyến đi và nhận gợi ý hành động xanh, gửi phản ánh hiện trường kèm ảnh GPS.
 2. **Chính quyền** → ra quyết định dựa trên dữ liệu, theo dõi hàng đợi xác minh phản ánh và rủi ro theo địa bàn để quản lý đô thị hiệu quả.
@@ -88,7 +88,7 @@ Dự án tập trung hình thành một nền tảng toàn diện kết hợp AI
 
 ## 🧱 Kiến trúc hệ thống
 
-![Banner](assets/images/Kien_truc_he_thong_GreenEduMap.png)
+![Banner](static/img/Kien_truc_he_thong_GreenEduMap.png)
 
 ### Thành phần và công nghệ sử dụng
 

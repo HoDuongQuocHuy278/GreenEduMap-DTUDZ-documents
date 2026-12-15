@@ -1,6 +1,8 @@
 # 🏗️ Kiến trúc hệ thống GreenEduMap
 
-![Kiến trúc hệ thống](../static/img/Kien_truc_he_thong_GreenEduMap.png)
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+<img alt="Kiến trúc hệ thống" src={useBaseUrl("/img/Kien_truc_he_thong_GreenEduMap.png")} />
 
 ## Tổng quan
 

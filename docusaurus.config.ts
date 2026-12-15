@@ -36,7 +36,7 @@ const config: Config = {
 
   themeConfig: {
     metadata: [{ name: 'keywords', content: 'smart city, urban monitoring, AI, IoT, city management' }],
-    image: 'img/Banner.png',
+    image: 'img/banner_greenedu.png',
     navbar: {
       title: 'GreenEduMap',
       logo: {

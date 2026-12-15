@@ -1,6 +1,8 @@
 # 🌿 GreenEduMap — Dữ liệu mở dẫn lối đô thị xanh
 
-![Banner](../static/img/banner_greenedu.png)
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+<img alt="Banner" src={useBaseUrl("/img/banner_greenedu.png")} />
 
 > _"Xanh hơn mỗi ngày – Dữ liệu vì cộng đồng xanh 🌍"_
 
@@ -22,7 +24,7 @@ GreenEduMap ra đời để giải quyết những vấn đề đó, hướng t�
 
 ## 👥 Dự án này dành cho ai?
 
-![Đối tượng chính](../static/img/doi_tuong_chinh.jpg)
+<img alt="Đối tượng chính" src={useBaseUrl("/img/doi_tuong_chinh.jpg")} />
 
 1. **Người dân & Sinh viên:** Xem chất lượng sống, nhận cảnh báo ô nhiễm, nắng nóng, mưa ngập theo khu vực/tuyến đi và nhận gợi ý hành động xanh, gửi phản ánh hiện trường kèm ảnh GPS.
 2. **Chính quyền:** Ra quyết định dựa trên dữ liệu, sử dụng dữ liệu để quản lý đô thị hiệu quả.
@@ -95,7 +97,7 @@ Dự án hướng tới xây dựng hệ sinh thái đô thị xanh thông minh,
 
 ## 📄 Giấy Phép
 
-Dự án này được phân phối dưới [GNU General Public License v3.0](../LICENSE). Xem file `LICENSE` để biết thêm chi tiết.
+Dự án này được phân phối dưới [GNU General Public License v3.0](./License.md). Xem file `LICENSE` để biết thêm chi tiết.
 
 ## 👨‍🏫 Giảng viên hướng dẫn
 - **Ts. Nguyễn Quốc Long**: quoclongdng@gmail.com
